@@ -1,0 +1,58 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`定義データ > 全敵・全行動の予告の種類（自動導出）のスナップショット 1`] = `
+{
+  "chouchin": {
+    "enzetsu": "attack",
+    "yobibi": "summon",
+  },
+  "hitotsume": {
+    "daiken": "attack",
+    "nirami": "debuff",
+  },
+  "honenezumi": {
+    "kajiru": "attack",
+    "kegasu": "debuff",
+  },
+  "hyakugai": {
+    "honearashi": "attack",
+    "honeyari": "attack",
+    "jubaku": "debuff",
+    "koushin": "attack",
+    "munate": "defend+summon",
+    "munate_solo": "defend",
+    "tensei": "special",
+  },
+  "kageboushi": {
+    "kagenui": "debuff",
+    "utsushimi": "attack",
+    "yamimatoi": "defend",
+  },
+  "kappa": {
+    "hikikomi": "attack+debuff",
+    "mizukaki": "defend",
+    "sara": "buff",
+  },
+  "karakasa": {
+    "mawarigasa": "attack",
+    "tsuki": "attack",
+  },
+  "kooni": {
+    "ikaku": "buff",
+    "kanabou": "attack",
+  },
+  "onibi": {
+    "moeutsuri": "attack+debuff",
+    "yurameki": "defend",
+  },
+  "raijuu": {
+    "jinrai": "attack",
+    "taiden": "defend+buff",
+  },
+  "ushioni": {
+    "dokuga": "attack+debuff",
+    "houkou": "buff+debuff",
+    "tosshin": "attack",
+  },
+}
+`;

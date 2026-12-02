@@ -1,0 +1,11 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`シード再現性（9.5） > 4. ゴールデン実行: 固定シードの自動プレイ1ランの最終状態ハッシュ 1`] = `
+{
+  "commands": 180,
+  "floor": 15,
+  "hash": "f0f57e55916df8082769d95870158903",
+  "hp": 0,
+  "screen": "defeat",
+}
+`;

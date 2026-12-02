@@ -1,0 +1,9 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`sfc32 / cyrb128（8.3） > 既知の値に固定する（ブラウザ間で一致させるため整数演算だけで計算する） 1`] = `
+[
+  665967,
+  698526,
+  743435,
+]
+`;
